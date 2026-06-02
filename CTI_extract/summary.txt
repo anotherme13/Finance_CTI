@@ -1,0 +1,29 @@
+Finance CTI extraction summary
+========================================
+Sources     : CASIE + UMBC-CyEnts (incident) + MITRE ATT&CK (actor/TTP)
+Accept rule (CASIE/UMBC) : coverage >= 4 AND mandatory ['technical_indicator', 'affected_asset', 'event_type']
+Accept rule (MITRE)      : coverage >= 4 AND mandatory ['threat_group', 'technical_indicator']
+
+Total finance records (pre-accept) : 4167
+Accepted samples                   : 1239
+  from CASIE                       : 1136
+  from UMBC-CyEnts                 : 48
+  from MITRE-ATTACK                : 55
+
+Coverage distribution (all finance records):
+  coverage 7 : 11
+  coverage 6 : 144
+  coverage 5 : 758
+  coverage 4 : 1687
+  coverage 3 : 1302
+  coverage 2 : 260
+  coverage 1 : 5
+
+Feature fill rate (within accepted):
+  actor                  370/1239  (29%)
+  event_type            1205/1239  (97%)
+  affected_asset        1193/1239  (96%)
+  technical_indicator   1239/1239  (100%)
+  consequence            387/1239  (31%)
+  threat_group           100/1239  (8%)
+  reporting_entity      1239/1239  (100%)
